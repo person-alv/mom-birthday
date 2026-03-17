@@ -707,4 +707,20 @@ h1, h2, h3 {
     .section {
         padding: 60px 0;
     }
+
+    .book {
+        /* Increased height specifically for mobile to fit photo + caption */
+        height: 110vw; 
+        width: 95vw;
+    }
+
+    .page-face {
+        padding: 20px;
+        justify-content: flex-start; /* Align content to top to give caption more room */
+    }
+
+    .photo-caption {
+        font-size: 13px;
+        margin-top: 15px;
+    }
 }
