@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Mum! ❤️</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Section 1: Landing / Splash -->
+    <section id="landing" class="section hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content anim-hidden" data-anim="fade-up">
+            <span class="hero-label">A birthday card for</span>
+            <h1 class="hero-title">Happy Birthday, Mum ❤️</h1>
+            <p class="hero-date" id="current-date">17 March 2026</p>
+            
+            <div class="music-nudge" id="music-nudge">
+                <span class="badge">🎵 Tap anywhere to begin</span>
+            </div>
+            
+            <div class="scroll-cue">
+                <span>↓</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: First Small Note -->
+    <section id="note-1" class="section note-section">
+        <div class="container">
+            <div class="note-card coral anim-hidden" data-anim="fade-left">
+                <div class="note-header">
+                    <svg class="heart-icon" viewBox="0 0 32 32">
+                        <path d="M16 28.5L13.8 26.5C6 19.4 1 14.9 1 9.3C1 4.7 4.6 1.1 9.2 1.1C11.8 1.1 14.3 2.3 16 4.3C17.7 2.3 20.2 1.1 22.8 1.1C27.4 1.1 31 4.7 31 9.3C31 14.9 26 19.4 18.2 26.5L16 28.5Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h2 class="note-title">For you, Mum</h2>
+                <p class="note-body">
+                    Happiest Birthday, Decided to do what I do best and make something special for your very special Birthday. Enjoy
+                </p>
+                <div class="note-footer">
+                    <span class="signature">— Alvin</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: The Photo Book -->
+    <section id="photo-book" class="section book-section">
+        <div class="container">
+            <div class="book-wrapper anim-hidden" data-anim="zoom-in">
+                <div class="book" id="book">
+                    <!-- Pages will be injected by JS -->
+                </div>
+                
+                <div class="book-controls">
+                    <button id="prev-btn" class="book-nav-btn" aria-label="Previous page">← PREV</button>
+                    <div class="book-progress" id="book-progress">
+                        <!-- Dots injected by JS -->
+                    </div>
+                    <button id="next-btn" class="book-nav-btn" aria-label="Next page">NEXT →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Voice Notes From Friends -->
+    <section id="voice-notes" class="section voice-section">
+        <div class="container">
+            <div class="section-header anim-hidden" data-anim="fade-up">
+                <span class="section-label">🎙️ They wanted to wish you</span>
+                <h2 class="section-title">Happy Birthday too</h2>
+                <p class="section-subtitle">From the people who love you</p>
+            </div>
+            
+            <div class="voice-grid" id="voice-grid">
+                <!-- Cards injected by JS from voiceNotes array -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Second Small Note -->
+    <section id="note-2" class="section note-section bg-warm">
+        <div class="container">
+            <div class="note-card amber anim-hidden" data-anim="fade-right">
+                <h2 class="note-title">You should have in Mind.....</h2>
+                <p class="note-body">
+                    Regardless of every circumstance and scenario, We always appreciate what you do and we truly do care even if we all express it differently. Even if I express it differently
+                </p>
+                <div class="note-accent">✨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Third Small Note -->
+    <section id="note-3" class="section note-section tint-turquoise">
+        <div class="container">
+            <div class="note-card turquoise anim-hidden" data-anim="zoom-in">
+                <div class="decorative-circle"></div>
+                <h2 class="note-title">Thank you for…</h2>
+                <p class="note-body">
+                    All the support, the guidance, the love and Care. I will forever hold it dear.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Closing Message -->
+    <section id="closing" class="section closing-section">
+        <div class="floating-hearts" id="floating-hearts"></div>
+        <div class="container">
+            <div class="closing-content">
+                <div class="decorative-hearts">
+                    <span class="heart-outline">♡</span>
+                    <span class="heart-outline">♡</span>
+                    <span class="heart-outline">♡</span>
+                </div>
+                
+                <span class="closing-label">From the bottom of my heart</span>
+                
+                <div class="closing-message anim-hidden" data-anim="stagger">
+                    <p>I truly Thank you for everything, and appreciate you and you should never forget that. Another Measure 🥂</p>
+                </div>
+                
+                <div class="closing-signoff anim-hidden" data-anim="fade-up" data-delay="0.6">
+                    <p class="signoff-text">With all my love,</p>
+                    <p class="signoff-name">Alvin Kariuki</p>
+                </div>
+                
+                <h2 class="final-headline anim-hidden" data-anim="fade-up" data-delay="1.0">Happy Birthday, Mum! 🎂</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Persistent: Music Player -->
+    <div id="music-player" class="music-pill">
+        <div class="music-info">
+            <span class="music-icon">🎵</span>
+            <div class="track-wrapper">
+                <span class="track-title" id="track-title">Loading...</span>
+            </div>
+        </div>
+        <button id="music-toggle" class="music-toggle-btn" aria-label="Play background music">
+            <span class="toggle-icon">▶</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
